@@ -6,12 +6,16 @@
   <title>Prédiction S2 — Bachelor DAIA (EST Casablanca)</title>
   <style>
     :root {
-      --bg: #f6f7f9;
+      --bg: #f4f6f9;
       --surface: #ffffff;
-      --text: #18181b;
-      --muted: #52525b;
-      --border: #e4e4e7;
-      --accent: #1e3a8a;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --accent: #1d4ed8;
+      --btn-bg: #0f172a;
+      --btn-text: #ffffff;
+      --btn-border: #0f172a;
       --ok-bg: #dcfce7;
       --ok-fg: #166534;
       --ko-bg: #fee2e2;
@@ -19,12 +23,16 @@
     }
 
     body.dark {
-      --bg: #0f1115;
-      --surface: #171a21;
-      --text: #f4f4f5;
-      --muted: #a1a1aa;
-      --border: #27272a;
-      --accent: #60a5fa;
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-alt: #192232;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #283548;
+      --accent: #38bdf8;
+      --btn-bg: #f8fafc;
+      --btn-text: #0f172a;
+      --btn-border: #f8fafc;
       --ok-bg: #14532d;
       --ok-fg: #bbf7d0;
       --ko-bg: #7f1d1d;
@@ -39,10 +47,11 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     .container {
-      max-width: 1040px;
+      max-width: 1060px;
       margin: 0 auto;
       padding: 24px 16px 48px;
     }
@@ -64,7 +73,7 @@
     }
 
     .brand img {
-      height: 48px;
+      height: 50px;
       width: auto;
       object-fit: contain;
     }
@@ -81,18 +90,46 @@
       margin: 2px 0 0;
     }
 
-    button, select {
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--btn-text);
+      background: var(--btn-bg);
+      border: 1px solid var(--btn-border);
+      border-radius: 999px;
+      padding: 8px 15px;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease, background-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .theme-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .theme-btn:active {
+      transform: translateY(0);
+    }
+
+    .action-btn, select {
+      font: inherit;
+      font-size: 0.875rem;
       color: var(--text);
-      background: var(--surface);
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 6px;
       padding: 7px 12px;
       cursor: pointer;
     }
 
-    button:hover, select:hover {
+    .action-btn:hover, select:hover, select:focus {
       border-color: var(--accent);
+      outline: none;
     }
 
     section {
@@ -101,6 +138,7 @@
       border-radius: 8px;
       padding: 18px;
       margin-bottom: 20px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
     }
 
     h2 {
@@ -118,6 +156,13 @@
       margin-bottom: 14px;
     }
 
+    .controls-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
     .metrics {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -126,6 +171,7 @@
     }
 
     .metric {
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 6px;
       padding: 12px;
@@ -165,7 +211,7 @@
     th {
       position: sticky;
       top: 0;
-      background: var(--bg);
+      background: var(--surface-alt);
       font-weight: 600;
     }
 
@@ -183,10 +229,10 @@
     .status-note {
       font-size: 0.82rem;
       color: var(--muted);
-      margin-top: 8px;
+      margin-top: 10px;
     }
 
-    @media (max-width: 700px) {
+    @media (max-width: 720px) {
       header { flex-direction: column; align-items: flex-start; }
       .metrics { grid-template-columns: 1fr; }
     }
@@ -202,7 +248,10 @@
           <p class="subtitle">EST Casablanca · Consommation des sorties du modèle Python (45 étudiants)</p>
         </div>
       </div>
-      <button id="themeBtn" type="button">Mode sombre</button>
+      <button id="themeBtn" class="theme-btn" type="button" aria-pressed="false" onclick="toggleDarkMode()">
+        <span id="themeIcon">🌙</span>
+        <span id="themeLabel">Mode sombre</span>
+      </button>
     </header>
 
     <section>
@@ -215,15 +264,15 @@
     <section>
       <div class="controls">
         <h2 style="margin:0;">2. Prédictions Python du Semestre 2</h2>
-        <div>
-          <label for="moduleSelect">Module S2 : </label>
-          <select id="moduleSelect">
+        <div class="controls-right">
+          <label for="moduleSelect">Module S2 :</label>
+          <select id="moduleSelect" onchange="renderModule(this.value)">
             <option value="m121">M121 — Réseaux de neurones et Apprentissage profond</option>
             <option value="m122">M122 — UX/UI Design et Développement mobile</option>
             <option value="m123">M123 — NLP et IA Générative</option>
             <option value="m124">M124 — Cloud computing et Sécurité des applications</option>
           </select>
-          <button id="exportBtn" type="button">Exporter CSV</button>
+          <button id="exportBtn" class="action-btn" type="button" onclick="exportCurrentCsv()">Exporter CSV</button>
         </div>
       </div>
 
@@ -245,7 +294,7 @@
       <div class="table-wrap">
         <table id="tablePred"></table>
       </div>
-      <p class="status-note" id="sourceStatus">Source : predictions_s2.json (généré par Python)</p>
+      <p class="status-note" id="sourceStatus">Chargement de predictions_s2.json...</p>
     </section>
   </div>
 
@@ -253,92 +302,113 @@
     let dataJson = null;
     let currentRows = [];
 
+    function applyTheme(isDark) {
+      document.body.classList.toggle("dark", isDark);
+      const btn = document.getElementById("themeBtn");
+      const icon = document.getElementById("themeIcon");
+      const label = document.getElementById("themeLabel");
+      if (btn) btn.setAttribute("aria-pressed", String(isDark));
+      if (icon) icon.textContent = isDark ? "☀️" : "🌙";
+      if (label) label.textContent = isDark ? "Mode clair" : "Mode sombre";
+      try {
+        localStorage.setItem("daia_dark_mode", isDark ? "1" : "0");
+      } catch (e) {}
+    }
+
+    function toggleDarkMode() {
+      const nextDark = !document.body.classList.contains("dark");
+      applyTheme(nextDark);
+    }
+
     function renderS1(students) {
-      if (!students || !students.length) return;
+      if (!Array.isArray(students) || !students.length) return;
       const cols = Object.keys(students[0]);
-      let html = "<thead><tr>" + cols.map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>";
+      let html = "<thead><tr>" + cols.map(c => "<th>" + c + "</th>").join("") + "</tr></thead><tbody>";
       for (const row of students) {
-        html += "<tr>" + cols.map(c => `<td>${typeof row[c] === "number" ? row[c].toFixed(2) : row[c]}</td>`).join("") + "</tr>";
+        html += "<tr>" + cols.map(c => {
+          const val = typeof row[c] === "number" ? row[c].toFixed(2) : row[c];
+          return "<td>" + val + "</td>";
+        }).join("") + "</tr>";
       }
       html += "</tbody>";
       document.getElementById("tableS1").innerHTML = html;
     }
 
     function renderModule(key) {
-      if (!dataJson || !dataJson.modules[key]) return;
+      if (!dataJson || !dataJson.modules || !dataJson.modules[key]) return;
       const mod = dataJson.modules[key];
-      currentRows = mod.predictions;
+      currentRows = Array.isArray(mod.predictions) ? mod.predictions : [];
 
-      document.getElementById("maeVal").textContent = `${Number(mod.mae).toFixed(2)} pts`;
+      document.getElementById("maeVal").textContent = Number(mod.mae).toFixed(2) + " pts";
       document.getElementById("r2Val").textContent = Number(mod.r2).toFixed(2);
-      document.getElementById("accVal").textContent = `${Number(mod.accuracy).toFixed(1)} %`;
+      document.getElementById("accVal").textContent = Number(mod.accuracy).toFixed(1) + " %";
 
       const headers = [
         "Étudiant", "Note réelle", "Note prédite",
         "Statut réel", "Statut prédit", "Probabilité validation"
       ];
-      let html = "<thead><tr>" + headers.map(h => `<th>${h}</th>`).join("") + "</tr></thead><tbody>";
+      let html = "<thead><tr>" + headers.map(h => "<th>" + h + "</th>").join("") + "</tr></thead><tbody>";
       for (const r of currentRows) {
         const clsReel = r.Statut_Reel === "Validé" ? "ok" : "ko";
         const clsPred = r.Statut_Predit === "Validé" ? "ok" : "ko";
-        html += `
-          <tr>
-            <td>${r.Etudiant_ID}</td>
-            <td>${Number(r.Note_Reelle).toFixed(2)}</td>
-            <td><strong>${Number(r.Note_Predite).toFixed(2)}</strong></td>
-            <td><span class="badge ${clsReel}">${r.Statut_Reel}</span></td>
-            <td><span class="badge ${clsPred}">${r.Statut_Predit}</span></td>
-            <td>${Number(r.Probabilite_Valide_Pct).toFixed(1)} %</td>
-          </tr>
-        `;
+        html +=
+          "<tr>" +
+            "<td>" + r.Etudiant_ID + "</td>" +
+            "<td>" + Number(r.Note_Reelle).toFixed(2) + "</td>" +
+            "<td><strong>" + Number(r.Note_Predite).toFixed(2) + "</strong></td>" +
+            "<td><span class='badge " + clsReel + "'>" + r.Statut_Reel + "</span></td>" +
+            "<td><span class='badge " + clsPred + "'>" + r.Statut_Predit + "</span></td>" +
+            "<td>" + Number(r.Probabilite_Valide_Pct).toFixed(1) + " %</td>" +
+          "</tr>";
       }
       html += "</tbody>";
       document.getElementById("tablePred").innerHTML = html;
+      document.getElementById("sourceStatus").textContent =
+        "Source : predictions_s2.json — " + (mod.label || key);
     }
 
-    async function init() {
+    function exportCurrentCsv() {
+      if (!currentRows.length) return;
+      const mod = document.getElementById("moduleSelect").value;
+      const cols = Object.keys(currentRows[0]);
+      const lines = [cols.join(",")];
+      for (const r of currentRows) {
+        lines.push(cols.map(c => r[c]).join(","));
+      }
+      const csvText = lines.join("\n");
+      const blob = new Blob([csvText], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "predictions_" + mod + ".csv";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    async function loadPythonJson() {
+      const statusEl = document.getElementById("sourceStatus");
       try {
         const res = await fetch("./predictions_s2.json", { cache: "no-store" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
+        if (!res.ok) {
+          throw new Error("HTTP " + res.status);
+        }
         dataJson = await res.json();
         renderS1(dataJson.etudiants_s1);
         renderModule(document.getElementById("moduleSelect").value);
       } catch (err) {
-        document.getElementById("sourceStatus").textContent =
-          "Lancez d'abord export_predictions.py puis ouvrez via un serveur local ou GitHub Pages (predictions_s2.json requis).";
+        statusEl.textContent =
+          "Impossible de charger ./predictions_s2.json — vérifiez que le fichier généré par Python est bien poussé à la racine de Est-ProjectML.";
       }
     }
 
-    document.getElementById("moduleSelect").addEventListener("change", (e) => {
-      renderModule(e.target.value);
-    });
-
-    document.getElementById("themeBtn").addEventListener("click", (e) => {
-      document.body.classList.toggle("dark");
-      e.target.textContent = document.body.classList.contains("dark")
-        ? "Mode clair"
-        : "Mode sombre";
-    });
-
-    document.getElementById("exportBtn").addEventListener("click", () => {
-      if (!currentRows.length) return;
-      const mod = document.getElementById("moduleSelect").value;
-      const cols = Object.keys(currentRows[0]);
-      const lines = [
-        cols.join(","),
-        ...currentRows.map(r => cols.map(c => r[c]).join(","))
-      ];
-      const blob = new Blob([lines.join("
-")], { type: "text/csv;charset=utf-8;" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `predictions_${mod}.csv`;
-      a.click();
-      URL.revokeObjectURL(url);
-    });
-
-    init();
+    (function init() {
+      let savedDark = false;
+      try {
+        savedDark = localStorage.getItem("daia_dark_mode") === "1";
+      } catch (e) {}
+      applyTheme(savedDark);
+      loadPythonJson();
+    })();
   </script>
 </body>
 </html>
