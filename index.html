@@ -245,7 +245,7 @@
         <img src="logo-est-casablanca.png" alt="Logo EST Casablanca" onerror="this.style.display='none'" />
         <div>
           <h1>Prédiction des modules du Semestre 2 — Bachelor DAIA</h1>
-          <p class="subtitle">EST Casablanca · Consommation des sorties du modèle Python (45 étudiants)</p>
+          <p class="subtitle">EST Casablanca</p>
         </div>
       </div>
       <button id="themeBtn" class="theme-btn" type="button" aria-pressed="false" onclick="toggleDarkMode()">
@@ -255,7 +255,7 @@
     </header>
 
     <section>
-      <h2>1. Notes du Semestre 1 (45 étudiants)</h2>
+      <h2>1. Notes du Semestre 1 </h2>
       <div class="table-wrap">
         <table id="tableS1"></table>
       </div>
@@ -263,7 +263,7 @@
 
     <section>
       <div class="controls">
-        <h2 style="margin:0;">2. Prédictions Python du Semestre 2</h2>
+        <h2 style="margin:0;">2. Prédictions du Semestre 2</h2>
         <div class="controls-right">
           <label for="moduleSelect">Module S2 :</label>
           <select id="moduleSelect" onchange="renderModule(this.value)">
@@ -278,15 +278,15 @@
 
       <div class="metrics">
         <div class="metric">
-          <div class="metric-label">MAE (Python — Régression)</div>
+          <div class="metric-label">MAE (Régression)</div>
           <div class="metric-value" id="maeVal">-</div>
         </div>
         <div class="metric">
-          <div class="metric-label">R² (Python — Régression)</div>
+          <div class="metric-label">R² (Régression)</div>
           <div class="metric-value" id="r2Val">-</div>
         </div>
         <div class="metric">
-          <div class="metric-label">Accuracy (Python — Classification)</div>
+          <div class="metric-label">Accuracy (Classification)</div>
           <div class="metric-value" id="accVal">-</div>
         </div>
       </div>
@@ -294,7 +294,7 @@
       <div class="table-wrap">
         <table id="tablePred"></table>
       </div>
-      <p class="status-note" id="sourceStatus">Chargement de predictions_s2.json...</p>
+      <p class="status-note" id="sourceStatus"></p>
     </section>
   </div>
 
