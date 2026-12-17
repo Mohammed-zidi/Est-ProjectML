@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prédiction S2 — Bachelor DAIA (EST Casablanca)</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #1e3a8a;
+      --ok-bg: #dcfce7;
+      --ok-fg: #166534;
+      --ko-bg: #fee2e2;
+      --ko-fg: #991b1b;
+    }
+
+    body.dark {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --border: #27272a;
+      --accent: #60a5fa;
+      --ok-bg: #14532d;
+      --ok-fg: #bbf7d0;
+      --ko-bg: #7f1d1d;
+      --ko-fg: #fecaca;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    h1 {
+      font-size: 1.25rem;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin: 2px 0 0;
+    }
+
+    button, select {
+      font: inherit;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 12px;
+      cursor: pointer;
+    }
+
+    button:hover, select:hover {
+      border-color: var(--accent);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1rem;
+      margin: 0 0 12px;
+      font-weight: 600;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .metric {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .metric-value {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      max-height: 340px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      font-weight: 600;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+    .ok { background: var(--ok-bg); color: var(--ok-fg); }
+    .ko { background: var(--ko-bg); color: var(--ko-fg); }
+
+    .status-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    @media (max-width: 700px) {
+      header { flex-direction: column; align-items: flex-start; }
+      .metrics { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo-est-casablanca.png" alt="Logo EST Casablanca" onerror="this.style.display='none'" />
+        <div>
+          <h1>Prédiction des modules du Semestre 2 — Bachelor DAIA</h1>
+          <p class="subtitle">EST Casablanca · Consommation des sorties du modèle Python (45 étudiants)</p>
+        </div>
+      </div>
+      <button id="themeBtn" type="button">Mode sombre</button>
+    </header>
+
+    <section>
+      <h2>1. Notes du Semestre 1 (45 étudiants)</h2>
+      <div class="table-wrap">
+        <table id="tableS1"></table>
+      </div>
+    </section>
+
+    <section>
+      <div class="controls">
+        <h2 style="margin:0;">2. Prédictions Python du Semestre 2</h2>
+        <div>
+          <label for="moduleSelect">Module S2 : </label>
+          <select id="moduleSelect">
+            <option value="m121">M121 — Réseaux de neurones et Apprentissage profond</option>
+            <option value="m122">M122 — UX/UI Design et Développement mobile</option>
+            <option value="m123">M123 — NLP et IA Générative</option>
+            <option value="m124">M124 — Cloud computing et Sécurité des applications</option>
+          </select>
+          <button id="exportBtn" type="button">Exporter CSV</button>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <div class="metric-label">MAE (Python — Régression)</div>
+          <div class="metric-value" id="maeVal">-</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">R² (Python — Régression)</div>
+          <div class="metric-value" id="r2Val">-</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Accuracy (Python — Classification)</div>
+          <div class="metric-value" id="accVal">-</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="tablePred"></table>
+      </div>
+      <p class="status-note" id="sourceStatus">Source : predictions_s2.json (généré par Python)</p>
+    </section>
+  </div>
+
+  <script>
+    let dataJson = null;
+    let currentRows = [];
+
+    function renderS1(students) {
+      if (!students || !students.length) return;
+      const cols = Object.keys(students[0]);
+      let html = "<thead><tr>" + cols.map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>";
+      for (const row of students) {
+        html += "<tr>" + cols.map(c => `<td>${typeof row[c] === "number" ? row[c].toFixed(2) : row[c]}</td>`).join("") + "</tr>";
+      }
+      html += "</tbody>";
+      document.getElementById("tableS1").innerHTML = html;
+    }
+
+    function renderModule(key) {
+      if (!dataJson || !dataJson.modules[key]) return;
+      const mod = dataJson.modules[key];
+      currentRows = mod.predictions;
+
+      document.getElementById("maeVal").textContent = `${Number(mod.mae).toFixed(2)} pts`;
+      document.getElementById("r2Val").textContent = Number(mod.r2).toFixed(2);
+      document.getElementById("accVal").textContent = `${Number(mod.accuracy).toFixed(1)} %`;
+
+      const headers = [
+        "Étudiant", "Note réelle", "Note prédite",
+        "Statut réel", "Statut prédit", "Probabilité validation"
+      ];
+      let html = "<thead><tr>" + headers.map(h => `<th>${h}</th>`).join("") + "</tr></thead><tbody>";
+      for (const r of currentRows) {
+        const clsReel = r.Statut_Reel === "Validé" ? "ok" : "ko";
+        const clsPred = r.Statut_Predit === "Validé" ? "ok" : "ko";
+        html += `
+          <tr>
+            <td>${r.Etudiant_ID}</td>
+            <td>${Number(r.Note_Reelle).toFixed(2)}</td>
+            <td><strong>${Number(r.Note_Predite).toFixed(2)}</strong></td>
+            <td><span class="badge ${clsReel}">${r.Statut_Reel}</span></td>
+            <td><span class="badge ${clsPred}">${r.Statut_Predit}</span></td>
+            <td>${Number(r.Probabilite_Valide_Pct).toFixed(1)} %</td>
+          </tr>
+        `;
+      }
+      html += "</tbody>";
+      document.getElementById("tablePred").innerHTML = html;
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("./predictions_s2.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        dataJson = await res.json();
+        renderS1(dataJson.etudiants_s1);
+        renderModule(document.getElementById("moduleSelect").value);
+      } catch (err) {
+        document.getElementById("sourceStatus").textContent =
+          "Lancez d'abord export_predictions.py puis ouvrez via un serveur local ou GitHub Pages (predictions_s2.json requis).";
+      }
+    }
+
+    document.getElementById("moduleSelect").addEventListener("change", (e) => {
+      renderModule(e.target.value);
+    });
+
+    document.getElementById("themeBtn").addEventListener("click", (e) => {
+      document.body.classList.toggle("dark");
+      e.target.textContent = document.body.classList.contains("dark")
+        ? "Mode clair"
+        : "Mode sombre";
+    });
+
+    document.getElementById("exportBtn").addEventListener("click", () => {
+      if (!currentRows.length) return;
+      const mod = document.getElementById("moduleSelect").value;
+      const cols = Object.keys(currentRows[0]);
+      const lines = [
+        cols.join(","),
+        ...currentRows.map(r => cols.map(c => r[c]).join(","))
+      ];
+      const blob = new Blob([lines.join("
+")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `predictions_${mod}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    init();
+  </script>
+</body>
+</html>

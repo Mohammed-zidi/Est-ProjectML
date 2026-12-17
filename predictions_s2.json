@@ -1,0 +1,1928 @@
+{
+  "etudiants_s1": [
+    {
+      "Etudiant_ID": "ETU-01",
+      "M111_POO": 13.49,
+      "M112_Maths_IA": 9.2,
+      "M113_Machine_Learning": 12.49,
+      "M114_Web_FullStack": 17.34,
+      "M115_Virtualisation": 14.19,
+      "M116_Agile_DevOps": 15.63,
+      "M117_Entreprenariat": 16.81
+    },
+    {
+      "Etudiant_ID": "ETU-02",
+      "M111_POO": 11.59,
+      "M112_Maths_IA": 10.03,
+      "M113_Machine_Learning": 15.11,
+      "M114_Web_FullStack": 10.81,
+      "M115_Virtualisation": 10.19,
+      "M116_Agile_DevOps": 12.97,
+      "M117_Entreprenariat": 10.2
+    },
+    {
+      "Etudiant_ID": "ETU-03",
+      "M111_POO": 13.94,
+      "M112_Maths_IA": 14.88,
+      "M113_Machine_Learning": 10.09,
+      "M114_Web_FullStack": 12.1,
+      "M115_Virtualisation": 9.61,
+      "M116_Agile_DevOps": 10.0,
+      "M117_Entreprenariat": 16.18
+    },
+    {
+      "Etudiant_ID": "ETU-04",
+      "M111_POO": 16.57,
+      "M112_Maths_IA": 12.6,
+      "M113_Machine_Learning": 11.22,
+      "M114_Web_FullStack": 15.28,
+      "M115_Virtualisation": 13.8,
+      "M116_Agile_DevOps": 10.94,
+      "M117_Entreprenariat": 13.52
+    },
+    {
+      "Etudiant_ID": "ETU-05",
+      "M111_POO": 11.3,
+      "M112_Maths_IA": 5.86,
+      "M113_Machine_Learning": 11.02,
+      "M114_Web_FullStack": 9.55,
+      "M115_Virtualisation": 11.9,
+      "M116_Agile_DevOps": 14.57,
+      "M117_Entreprenariat": 11.24
+    },
+    {
+      "Etudiant_ID": "ETU-06",
+      "M111_POO": 11.3,
+      "M112_Maths_IA": 12.54,
+      "M113_Machine_Learning": 7.81,
+      "M114_Web_FullStack": 13.64,
+      "M115_Virtualisation": 14.43,
+      "M116_Agile_DevOps": 10.9,
+      "M117_Entreprenariat": 14.56
+    },
+    {
+      "Etudiant_ID": "ETU-07",
+      "M111_POO": 16.74,
+      "M112_Maths_IA": 10.27,
+      "M113_Machine_Learning": 13.09,
+      "M114_Web_FullStack": 16.66,
+      "M115_Virtualisation": 13.78,
+      "M116_Agile_DevOps": 13.36,
+      "M117_Entreprenariat": 13.96
+    },
+    {
+      "Etudiant_ID": "ETU-08",
+      "M111_POO": 14.3,
+      "M112_Maths_IA": 9.33,
+      "M113_Machine_Learning": 12.98,
+      "M114_Web_FullStack": 8.5,
+      "M115_Virtualisation": 12.3,
+      "M116_Agile_DevOps": 12.92,
+      "M117_Entreprenariat": 12.12
+    },
+    {
+      "Etudiant_ID": "ETU-09",
+      "M111_POO": 10.59,
+      "M112_Maths_IA": 13.46,
+      "M113_Machine_Learning": 12.22,
+      "M114_Web_FullStack": 13.52,
+      "M115_Virtualisation": 10.21,
+      "M116_Agile_DevOps": 11.11,
+      "M117_Entreprenariat": 13.66
+    },
+    {
+      "Etudiant_ID": "ETU-10",
+      "M111_POO": 13.63,
+      "M112_Maths_IA": 14.8,
+      "M113_Machine_Learning": 11.5,
+      "M114_Web_FullStack": 13.73,
+      "M115_Virtualisation": 8.41,
+      "M116_Agile_DevOps": 18.37,
+      "M117_Entreprenariat": 12.61
+    },
+    {
+      "Etudiant_ID": "ETU-11",
+      "M111_POO": 10.61,
+      "M112_Maths_IA": 14.48,
+      "M113_Machine_Learning": 7.95,
+      "M114_Web_FullStack": 15.19,
+      "M115_Virtualisation": 11.29,
+      "M116_Agile_DevOps": 14.45,
+      "M117_Entreprenariat": 13.76
+    },
+    {
+      "Etudiant_ID": "ETU-12",
+      "M111_POO": 10.6,
+      "M112_Maths_IA": 8.81,
+      "M113_Machine_Learning": 10.94,
+      "M114_Web_FullStack": 9.54,
+      "M115_Virtualisation": 14.81,
+      "M116_Agile_DevOps": 7.53,
+      "M117_Entreprenariat": 15.02
+    },
+    {
+      "Etudiant_ID": "ETU-13",
+      "M111_POO": 12.73,
+      "M112_Maths_IA": 10.51,
+      "M113_Machine_Learning": 11.17,
+      "M114_Web_FullStack": 9.3,
+      "M115_Virtualisation": 13.08,
+      "M116_Agile_DevOps": 13.28,
+      "M117_Entreprenariat": 17.15
+    },
+    {
+      "Etudiant_ID": "ETU-14",
+      "M111_POO": 6.26,
+      "M112_Maths_IA": 12.56,
+      "M113_Machine_Learning": 9.79,
+      "M114_Web_FullStack": 14.46,
+      "M115_Virtualisation": 9.14,
+      "M116_Agile_DevOps": 11.08,
+      "M117_Entreprenariat": 10.65
+    },
+    {
+      "Etudiant_ID": "ETU-15",
+      "M111_POO": 6.83,
+      "M112_Maths_IA": 14.62,
+      "M113_Machine_Learning": 11.72,
+      "M114_Web_FullStack": 13.83,
+      "M115_Virtualisation": 12.97,
+      "M116_Agile_DevOps": 15.02,
+      "M117_Entreprenariat": 18.41
+    },
+    {
+      "Etudiant_ID": "ETU-16",
+      "M111_POO": 10.31,
+      "M112_Maths_IA": 9.97,
+      "M113_Machine_Learning": 13.41,
+      "M114_Web_FullStack": 13.7,
+      "M115_Virtualisation": 13.54,
+      "M116_Agile_DevOps": 10.74,
+      "M117_Entreprenariat": 9.01
+    },
+    {
+      "Etudiant_ID": "ETU-17",
+      "M111_POO": 8.96,
+      "M112_Maths_IA": 10.91,
+      "M113_Machine_Learning": 17.86,
+      "M114_Web_FullStack": 13.97,
+      "M115_Virtualisation": 10.11,
+      "M116_Agile_DevOps": 12.5,
+      "M117_Entreprenariat": 13.15
+    },
+    {
+      "Etudiant_ID": "ETU-18",
+      "M111_POO": 12.94,
+      "M112_Maths_IA": 7.96,
+      "M113_Machine_Learning": 12.72,
+      "M114_Web_FullStack": 11.1,
+      "M115_Virtualisation": 12.92,
+      "M116_Agile_DevOps": 14.11,
+      "M117_Entreprenariat": 14.85
+    },
+    {
+      "Etudiant_ID": "ETU-19",
+      "M111_POO": 9.28,
+      "M112_Maths_IA": 7.67,
+      "M113_Machine_Learning": 12.97,
+      "M114_Web_FullStack": 13.65,
+      "M115_Virtualisation": 12.66,
+      "M116_Agile_DevOps": 15.05,
+      "M117_Entreprenariat": 14.15
+    },
+    {
+      "Etudiant_ID": "ETU-20",
+      "M111_POO": 7.76,
+      "M112_Maths_IA": 14.1,
+      "M113_Machine_Learning": 11.98,
+      "M114_Web_FullStack": 13.82,
+      "M115_Virtualisation": 9.41,
+      "M116_Agile_DevOps": 9.68,
+      "M117_Entreprenariat": 12.07
+    },
+    {
+      "Etudiant_ID": "ETU-21",
+      "M111_POO": 16.4,
+      "M112_Maths_IA": 15.84,
+      "M113_Machine_Learning": 6.44,
+      "M114_Web_FullStack": 11.0,
+      "M115_Virtualisation": 13.47,
+      "M116_Agile_DevOps": 11.93,
+      "M117_Entreprenariat": 13.02
+    },
+    {
+      "Etudiant_ID": "ETU-22",
+      "M111_POO": 11.32,
+      "M112_Maths_IA": 11.27,
+      "M113_Machine_Learning": 12.12,
+      "M114_Web_FullStack": 18.22,
+      "M115_Virtualisation": 14.01,
+      "M116_Agile_DevOps": 11.57,
+      "M117_Entreprenariat": 12.37
+    },
+    {
+      "Etudiant_ID": "ETU-23",
+      "M111_POO": 12.2,
+      "M112_Maths_IA": 14.71,
+      "M113_Machine_Learning": 12.38,
+      "M114_Web_FullStack": 14.33,
+      "M115_Virtualisation": 15.42,
+      "M116_Agile_DevOps": 11.1,
+      "M117_Entreprenariat": 12.14
+    },
+    {
+      "Etudiant_ID": "ETU-24",
+      "M111_POO": 7.73,
+      "M112_Maths_IA": 12.66,
+      "M113_Machine_Learning": 19.59,
+      "M114_Web_FullStack": 9.66,
+      "M115_Virtualisation": 15.35,
+      "M116_Agile_DevOps": 17.39,
+      "M117_Entreprenariat": 15.45
+    },
+    {
+      "Etudiant_ID": "ETU-25",
+      "M111_POO": 10.37,
+      "M112_Maths_IA": 9.44,
+      "M113_Machine_Learning": 11.62,
+      "M114_Web_FullStack": 14.84,
+      "M115_Virtualisation": 8.78,
+      "M116_Agile_DevOps": 13.85,
+      "M117_Entreprenariat": 14.32
+    },
+    {
+      "Etudiant_ID": "ETU-26",
+      "M111_POO": 12.33,
+      "M112_Maths_IA": 12.66,
+      "M113_Machine_Learning": 13.1,
+      "M114_Web_FullStack": 10.27,
+      "M115_Virtualisation": 9.97,
+      "M116_Agile_DevOps": 9.52,
+      "M117_Entreprenariat": 11.91
+    },
+    {
+      "Etudiant_ID": "ETU-27",
+      "M111_POO": 8.55,
+      "M112_Maths_IA": 16.42,
+      "M113_Machine_Learning": 12.1,
+      "M114_Web_FullStack": 15.2,
+      "M115_Virtualisation": 13.89,
+      "M116_Agile_DevOps": 15.19,
+      "M117_Entreprenariat": 15.57
+    },
+    {
+      "Etudiant_ID": "ETU-28",
+      "M111_POO": 13.13,
+      "M112_Maths_IA": 11.39,
+      "M113_Machine_Learning": 8.69,
+      "M114_Web_FullStack": 16.24,
+      "M115_Virtualisation": 13.89,
+      "M116_Agile_DevOps": 18.32,
+      "M117_Entreprenariat": 14.21
+    },
+    {
+      "Etudiant_ID": "ETU-29",
+      "M111_POO": 10.2,
+      "M112_Maths_IA": 16.51,
+      "M113_Machine_Learning": 15.63,
+      "M114_Web_FullStack": 10.7,
+      "M115_Virtualisation": 13.89,
+      "M116_Agile_DevOps": 15.48,
+      "M117_Entreprenariat": 15.37
+    },
+    {
+      "Etudiant_ID": "ETU-30",
+      "M111_POO": 11.12,
+      "M112_Maths_IA": 3.12,
+      "M113_Machine_Learning": 14.46,
+      "M114_Web_FullStack": 15.7,
+      "M115_Virtualisation": 20.0,
+      "M116_Agile_DevOps": 8.85,
+      "M117_Entreprenariat": 14.95
+    },
+    {
+      "Etudiant_ID": "ETU-31",
+      "M111_POO": 10.19,
+      "M112_Maths_IA": 14.13,
+      "M113_Machine_Learning": 14.57,
+      "M114_Web_FullStack": 14.16,
+      "M115_Virtualisation": 14.04,
+      "M116_Agile_DevOps": 11.54,
+      "M117_Entreprenariat": 11.59
+    },
+    {
+      "Etudiant_ID": "ETU-32",
+      "M111_POO": 17.56,
+      "M112_Maths_IA": 11.78,
+      "M113_Machine_Learning": 9.47,
+      "M114_Web_FullStack": 15.3,
+      "M115_Virtualisation": 15.57,
+      "M116_Agile_DevOps": 16.09,
+      "M117_Entreprenariat": 12.21
+    },
+    {
+      "Etudiant_ID": "ETU-33",
+      "M111_POO": 11.96,
+      "M112_Maths_IA": 10.54,
+      "M113_Machine_Learning": 16.41,
+      "M114_Web_FullStack": 18.31,
+      "M115_Virtualisation": 15.08,
+      "M116_Agile_DevOps": 10.96,
+      "M117_Entreprenariat": 15.22
+    },
+    {
+      "Etudiant_ID": "ETU-34",
+      "M111_POO": 8.83,
+      "M112_Maths_IA": 11.79,
+      "M113_Machine_Learning": 7.99,
+      "M114_Web_FullStack": 12.31,
+      "M115_Virtualisation": 14.26,
+      "M116_Agile_DevOps": 13.95,
+      "M117_Entreprenariat": 14.9
+    },
+    {
+      "Etudiant_ID": "ETU-35",
+      "M111_POO": 14.47,
+      "M112_Maths_IA": 5.14,
+      "M113_Machine_Learning": 13.96,
+      "M114_Web_FullStack": 10.89,
+      "M115_Virtualisation": 11.65,
+      "M116_Agile_DevOps": 14.81,
+      "M117_Entreprenariat": 13.45
+    },
+    {
+      "Etudiant_ID": "ETU-36",
+      "M111_POO": 8.34,
+      "M112_Maths_IA": 10.8,
+      "M113_Machine_Learning": 18.77,
+      "M114_Web_FullStack": 10.51,
+      "M115_Virtualisation": 14.55,
+      "M116_Agile_DevOps": 10.39,
+      "M117_Entreprenariat": 13.77
+    },
+    {
+      "Etudiant_ID": "ETU-37",
+      "M111_POO": 12.63,
+      "M112_Maths_IA": 12.64,
+      "M113_Machine_Learning": 9.23,
+      "M114_Web_FullStack": 10.72,
+      "M115_Virtualisation": 10.41,
+      "M116_Agile_DevOps": 12.65,
+      "M117_Entreprenariat": 16.44
+    },
+    {
+      "Etudiant_ID": "ETU-38",
+      "M111_POO": 6.12,
+      "M112_Maths_IA": 16.23,
+      "M113_Machine_Learning": 10.5,
+      "M114_Web_FullStack": 12.78,
+      "M115_Virtualisation": 11.86,
+      "M116_Agile_DevOps": 5.0,
+      "M117_Entreprenariat": 12.14
+    },
+    {
+      "Etudiant_ID": "ETU-39",
+      "M111_POO": 8.02,
+      "M112_Maths_IA": 9.84,
+      "M113_Machine_Learning": 12.5,
+      "M114_Web_FullStack": 13.96,
+      "M115_Virtualisation": 11.19,
+      "M116_Agile_DevOps": 10.14,
+      "M117_Entreprenariat": 14.76
+    },
+    {
+      "Etudiant_ID": "ETU-40",
+      "M111_POO": 12.59,
+      "M112_Maths_IA": 8.91,
+      "M113_Machine_Learning": 10.69,
+      "M114_Web_FullStack": 13.77,
+      "M115_Virtualisation": 12.72,
+      "M116_Agile_DevOps": 12.14,
+      "M117_Entreprenariat": 13.03
+    },
+    {
+      "Etudiant_ID": "ETU-41",
+      "M111_POO": 14.22,
+      "M112_Maths_IA": 9.89,
+      "M113_Machine_Learning": 7.55,
+      "M114_Web_FullStack": 15.32,
+      "M115_Virtualisation": 18.75,
+      "M116_Agile_DevOps": 9.56,
+      "M117_Entreprenariat": 13.0
+    },
+    {
+      "Etudiant_ID": "ETU-42",
+      "M111_POO": 12.51,
+      "M112_Maths_IA": 14.43,
+      "M113_Machine_Learning": 12.41,
+      "M114_Web_FullStack": 13.04,
+      "M115_Virtualisation": 7.46,
+      "M116_Agile_DevOps": 17.04,
+      "M117_Entreprenariat": 16.03
+    },
+    {
+      "Etudiant_ID": "ETU-43",
+      "M111_POO": 11.65,
+      "M112_Maths_IA": 12.55,
+      "M113_Machine_Learning": 9.01,
+      "M114_Web_FullStack": 17.07,
+      "M115_Virtualisation": 14.35,
+      "M116_Agile_DevOps": 9.08,
+      "M117_Entreprenariat": 15.4
+    },
+    {
+      "Etudiant_ID": "ETU-44",
+      "M111_POO": 11.1,
+      "M112_Maths_IA": 9.8,
+      "M113_Machine_Learning": 13.62,
+      "M114_Web_FullStack": 12.26,
+      "M115_Virtualisation": 8.15,
+      "M116_Agile_DevOps": 11.66,
+      "M117_Entreprenariat": 15.37
+    },
+    {
+      "Etudiant_ID": "ETU-45",
+      "M111_POO": 7.56,
+      "M112_Maths_IA": 13.14,
+      "M113_Machine_Learning": 9.44,
+      "M114_Web_FullStack": 20.0,
+      "M115_Virtualisation": 11.23,
+      "M116_Agile_DevOps": 13.14,
+      "M117_Entreprenariat": 16.5
+    }
+  ],
+  "modules": {
+    "m121": {
+      "label": "M121 — Réseaux de neurones et Apprentissage profond",
+      "mae": 0.67,
+      "r2": 0.73,
+      "accuracy": 88.9,
+      "predictions": [
+        {
+          "Etudiant_ID": "ETU-01",
+          "Note_Reelle": 11.14,
+          "Note_Predite": 10.18,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 53.1
+        },
+        {
+          "Etudiant_ID": "ETU-02",
+          "Note_Reelle": 13.36,
+          "Note_Predite": 12.5,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.5
+        },
+        {
+          "Etudiant_ID": "ETU-03",
+          "Note_Reelle": 12.23,
+          "Note_Predite": 13.18,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.7
+        },
+        {
+          "Etudiant_ID": "ETU-04",
+          "Note_Reelle": 12.8,
+          "Note_Predite": 11.9,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.3
+        },
+        {
+          "Etudiant_ID": "ETU-05",
+          "Note_Reelle": 8.56,
+          "Note_Predite": 8.73,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 4.0
+        },
+        {
+          "Etudiant_ID": "ETU-06",
+          "Note_Reelle": 10.41,
+          "Note_Predite": 10.28,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 67.4
+        },
+        {
+          "Etudiant_ID": "ETU-07",
+          "Note_Reelle": 12.96,
+          "Note_Predite": 11.29,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 93.0
+        },
+        {
+          "Etudiant_ID": "ETU-08",
+          "Note_Reelle": 10.41,
+          "Note_Predite": 11.73,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 96.0
+        },
+        {
+          "Etudiant_ID": "ETU-09",
+          "Note_Reelle": 15.34,
+          "Note_Predite": 12.78,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.3
+        },
+        {
+          "Etudiant_ID": "ETU-10",
+          "Note_Reelle": 11.89,
+          "Note_Predite": 12.57,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 97.2
+        },
+        {
+          "Etudiant_ID": "ETU-11",
+          "Note_Reelle": 9.58,
+          "Note_Predite": 10.75,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 66.8
+        },
+        {
+          "Etudiant_ID": "ETU-12",
+          "Note_Reelle": 11.45,
+          "Note_Predite": 10.78,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 89.9
+        },
+        {
+          "Etudiant_ID": "ETU-13",
+          "Note_Reelle": 12.06,
+          "Note_Predite": 11.51,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 94.7
+        },
+        {
+          "Etudiant_ID": "ETU-14",
+          "Note_Reelle": 11.49,
+          "Note_Predite": 10.74,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 60.2
+        },
+        {
+          "Etudiant_ID": "ETU-15",
+          "Note_Reelle": 13.35,
+          "Note_Predite": 12.6,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.0
+        },
+        {
+          "Etudiant_ID": "ETU-16",
+          "Note_Reelle": 11.54,
+          "Note_Predite": 11.22,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 91.1
+        },
+        {
+          "Etudiant_ID": "ETU-17",
+          "Note_Reelle": 12.68,
+          "Note_Predite": 13.79,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-18",
+          "Note_Reelle": 10.7,
+          "Note_Predite": 10.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 70.4
+        },
+        {
+          "Etudiant_ID": "ETU-19",
+          "Note_Reelle": 9.34,
+          "Note_Predite": 9.87,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 29.0
+        },
+        {
+          "Etudiant_ID": "ETU-20",
+          "Note_Reelle": 13.78,
+          "Note_Predite": 12.82,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.2
+        },
+        {
+          "Etudiant_ID": "ETU-21",
+          "Note_Reelle": 11.47,
+          "Note_Predite": 11.71,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 97.1
+        },
+        {
+          "Etudiant_ID": "ETU-22",
+          "Note_Reelle": 10.58,
+          "Note_Predite": 10.83,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 83.1
+        },
+        {
+          "Etudiant_ID": "ETU-23",
+          "Note_Reelle": 12.99,
+          "Note_Predite": 13.05,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-24",
+          "Note_Reelle": 15.82,
+          "Note_Predite": 15.27,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-25",
+          "Note_Reelle": 9.78,
+          "Note_Predite": 10.32,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 37.4
+        },
+        {
+          "Etudiant_ID": "ETU-26",
+          "Note_Reelle": 11.76,
+          "Note_Predite": 13.39,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-27",
+          "Note_Reelle": 14.01,
+          "Note_Predite": 13.28,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-28",
+          "Note_Reelle": 10.67,
+          "Note_Predite": 9.21,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 9.8
+        },
+        {
+          "Etudiant_ID": "ETU-29",
+          "Note_Reelle": 14.82,
+          "Note_Predite": 15.55,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-30",
+          "Note_Reelle": 8.41,
+          "Note_Predite": 8.56,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 18.0
+        },
+        {
+          "Etudiant_ID": "ETU-31",
+          "Note_Reelle": 14.24,
+          "Note_Predite": 13.65,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-32",
+          "Note_Reelle": 9.44,
+          "Note_Predite": 10.14,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 57.7
+        },
+        {
+          "Etudiant_ID": "ETU-33",
+          "Note_Reelle": 11.49,
+          "Note_Predite": 12.62,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        },
+        {
+          "Etudiant_ID": "ETU-34",
+          "Note_Reelle": 8.85,
+          "Note_Predite": 9.77,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 32.9
+        },
+        {
+          "Etudiant_ID": "ETU-35",
+          "Note_Reelle": 9.76,
+          "Note_Predite": 9.87,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 30.9
+        },
+        {
+          "Etudiant_ID": "ETU-36",
+          "Note_Reelle": 14.54,
+          "Note_Predite": 14.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-37",
+          "Note_Reelle": 13.02,
+          "Note_Predite": 11.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 93.0
+        },
+        {
+          "Etudiant_ID": "ETU-38",
+          "Note_Reelle": 13.76,
+          "Note_Predite": 13.5,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-39",
+          "Note_Reelle": 10.65,
+          "Note_Predite": 11.13,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 85.9
+        },
+        {
+          "Etudiant_ID": "ETU-40",
+          "Note_Reelle": 10.05,
+          "Note_Predite": 9.82,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 36.1
+        },
+        {
+          "Etudiant_ID": "ETU-41",
+          "Note_Reelle": 7.97,
+          "Note_Predite": 8.71,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 19.3
+        },
+        {
+          "Etudiant_ID": "ETU-42",
+          "Note_Reelle": 13.3,
+          "Note_Predite": 13.22,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.2
+        },
+        {
+          "Etudiant_ID": "ETU-43",
+          "Note_Reelle": 10.49,
+          "Note_Predite": 10.62,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 82.9
+        },
+        {
+          "Etudiant_ID": "ETU-44",
+          "Note_Reelle": 12.07,
+          "Note_Predite": 12.08,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 96.0
+        },
+        {
+          "Etudiant_ID": "ETU-45",
+          "Note_Reelle": 9.84,
+          "Note_Predite": 10.28,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 44.1
+        }
+      ]
+    },
+    "m122": {
+      "label": "M122 — UX/UI Design et Développement mobile",
+      "mae": 0.67,
+      "r2": 0.69,
+      "accuracy": 88.9,
+      "predictions": [
+        {
+          "Etudiant_ID": "ETU-01",
+          "Note_Reelle": 16.73,
+          "Note_Predite": 16.29,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-02",
+          "Note_Reelle": 12.79,
+          "Note_Predite": 11.24,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        },
+        {
+          "Etudiant_ID": "ETU-03",
+          "Note_Reelle": 13.13,
+          "Note_Predite": 12.7,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-04",
+          "Note_Reelle": 15.89,
+          "Note_Predite": 14.25,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-05",
+          "Note_Reelle": 11.16,
+          "Note_Predite": 11.77,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.7
+        },
+        {
+          "Etudiant_ID": "ETU-06",
+          "Note_Reelle": 12.59,
+          "Note_Predite": 13.16,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-07",
+          "Note_Reelle": 16.55,
+          "Note_Predite": 15.46,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-08",
+          "Note_Reelle": 10.8,
+          "Note_Predite": 11.07,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-09",
+          "Note_Reelle": 12.78,
+          "Note_Predite": 12.55,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-10",
+          "Note_Reelle": 12.6,
+          "Note_Predite": 14.0,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-11",
+          "Note_Reelle": 13.63,
+          "Note_Predite": 14.07,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-12",
+          "Note_Reelle": 11.28,
+          "Note_Predite": 10.83,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-13",
+          "Note_Reelle": 13.25,
+          "Note_Predite": 12.15,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-14",
+          "Note_Reelle": 12.58,
+          "Note_Predite": 12.16,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-15",
+          "Note_Reelle": 15.0,
+          "Note_Predite": 13.4,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.2
+        },
+        {
+          "Etudiant_ID": "ETU-16",
+          "Note_Reelle": 11.06,
+          "Note_Predite": 11.89,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-17",
+          "Note_Reelle": 13.39,
+          "Note_Predite": 12.44,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.3
+        },
+        {
+          "Etudiant_ID": "ETU-18",
+          "Note_Reelle": 12.43,
+          "Note_Predite": 12.89,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.7
+        },
+        {
+          "Etudiant_ID": "ETU-19",
+          "Note_Reelle": 15.04,
+          "Note_Predite": 13.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.3
+        },
+        {
+          "Etudiant_ID": "ETU-20",
+          "Note_Reelle": 10.77,
+          "Note_Predite": 11.75,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-21",
+          "Note_Reelle": 11.92,
+          "Note_Predite": 12.37,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-22",
+          "Note_Reelle": 14.55,
+          "Note_Predite": 14.81,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-23",
+          "Note_Reelle": 10.81,
+          "Note_Predite": 12.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-24",
+          "Note_Reelle": 9.32,
+          "Note_Predite": 10.9,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 12.4
+        },
+        {
+          "Etudiant_ID": "ETU-25",
+          "Note_Reelle": 12.51,
+          "Note_Predite": 14.19,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-26",
+          "Note_Reelle": 11.31,
+          "Note_Predite": 10.76,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-27",
+          "Note_Reelle": 13.67,
+          "Note_Predite": 13.57,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        },
+        {
+          "Etudiant_ID": "ETU-28",
+          "Note_Reelle": 17.25,
+          "Note_Predite": 15.79,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-29",
+          "Note_Reelle": 12.39,
+          "Note_Predite": 11.42,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 93.9
+        },
+        {
+          "Etudiant_ID": "ETU-30",
+          "Note_Reelle": 13.52,
+          "Note_Predite": 14.11,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.5
+        },
+        {
+          "Etudiant_ID": "ETU-31",
+          "Note_Reelle": 11.51,
+          "Note_Predite": 12.1,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-32",
+          "Note_Reelle": 16.1,
+          "Note_Predite": 15.15,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-33",
+          "Note_Reelle": 14.36,
+          "Note_Predite": 15.03,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-34",
+          "Note_Reelle": 13.85,
+          "Note_Predite": 12.78,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-35",
+          "Note_Reelle": 13.76,
+          "Note_Predite": 13.12,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.5
+        },
+        {
+          "Etudiant_ID": "ETU-36",
+          "Note_Reelle": 9.78,
+          "Note_Predite": 10.32,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 87.0
+        },
+        {
+          "Etudiant_ID": "ETU-37",
+          "Note_Reelle": 10.1,
+          "Note_Predite": 12.6,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-38",
+          "Note_Reelle": 12.31,
+          "Note_Predite": 10.14,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-39",
+          "Note_Reelle": 12.16,
+          "Note_Predite": 12.75,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-40",
+          "Note_Reelle": 14.79,
+          "Note_Predite": 13.54,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-41",
+          "Note_Reelle": 12.73,
+          "Note_Predite": 14.06,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-42",
+          "Note_Reelle": 12.61,
+          "Note_Predite": 13.9,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-43",
+          "Note_Reelle": 15.2,
+          "Note_Predite": 14.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-44",
+          "Note_Reelle": 12.43,
+          "Note_Predite": 12.76,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-45",
+          "Note_Reelle": 15.2,
+          "Note_Predite": 16.16,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        }
+      ]
+    },
+    "m123": {
+      "label": "M123 — NLP et IA Générative",
+      "mae": 1.24,
+      "r2": 0.35,
+      "accuracy": 88.9,
+      "predictions": [
+        {
+          "Etudiant_ID": "ETU-01",
+          "Note_Reelle": 13.42,
+          "Note_Predite": 12.23,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.7
+        },
+        {
+          "Etudiant_ID": "ETU-02",
+          "Note_Reelle": 10.76,
+          "Note_Predite": 12.78,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 89.6
+        },
+        {
+          "Etudiant_ID": "ETU-03",
+          "Note_Reelle": 12.07,
+          "Note_Predite": 11.21,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.6
+        },
+        {
+          "Etudiant_ID": "ETU-04",
+          "Note_Reelle": 12.89,
+          "Note_Predite": 12.6,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-05",
+          "Note_Reelle": 9.57,
+          "Note_Predite": 9.73,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 5.7
+        },
+        {
+          "Etudiant_ID": "ETU-06",
+          "Note_Reelle": 11.92,
+          "Note_Predite": 11.04,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 95.8
+        },
+        {
+          "Etudiant_ID": "ETU-07",
+          "Note_Reelle": 11.42,
+          "Note_Predite": 12.86,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-08",
+          "Note_Reelle": 8.43,
+          "Note_Predite": 11.37,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 71.3
+        },
+        {
+          "Etudiant_ID": "ETU-09",
+          "Note_Reelle": 14.77,
+          "Note_Predite": 12.5,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.6
+        },
+        {
+          "Etudiant_ID": "ETU-10",
+          "Note_Reelle": 13.68,
+          "Note_Predite": 12.91,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 90.1
+        },
+        {
+          "Etudiant_ID": "ETU-11",
+          "Note_Reelle": 11.0,
+          "Note_Predite": 11.73,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 91.6
+        },
+        {
+          "Etudiant_ID": "ETU-12",
+          "Note_Reelle": 12.02,
+          "Note_Predite": 10.27,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 88.1
+        },
+        {
+          "Etudiant_ID": "ETU-13",
+          "Note_Reelle": 10.63,
+          "Note_Predite": 10.59,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 72.0
+        },
+        {
+          "Etudiant_ID": "ETU-14",
+          "Note_Reelle": 13.58,
+          "Note_Predite": 11.66,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 74.0
+        },
+        {
+          "Etudiant_ID": "ETU-15",
+          "Note_Reelle": 13.36,
+          "Note_Predite": 12.98,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 96.7
+        },
+        {
+          "Etudiant_ID": "ETU-16",
+          "Note_Reelle": 15.16,
+          "Note_Predite": 13.21,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.6
+        },
+        {
+          "Etudiant_ID": "ETU-17",
+          "Note_Reelle": 16.91,
+          "Note_Predite": 14.27,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.7
+        },
+        {
+          "Etudiant_ID": "ETU-18",
+          "Note_Reelle": 10.3,
+          "Note_Predite": 10.97,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 80.3
+        },
+        {
+          "Etudiant_ID": "ETU-19",
+          "Note_Reelle": 12.65,
+          "Note_Predite": 11.56,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 79.6
+        },
+        {
+          "Etudiant_ID": "ETU-20",
+          "Note_Reelle": 14.09,
+          "Note_Predite": 12.73,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 97.8
+        },
+        {
+          "Etudiant_ID": "ETU-21",
+          "Note_Reelle": 12.79,
+          "Note_Predite": 11.21,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 94.5
+        },
+        {
+          "Etudiant_ID": "ETU-22",
+          "Note_Reelle": 12.0,
+          "Note_Predite": 13.35,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-23",
+          "Note_Reelle": 14.64,
+          "Note_Predite": 14.4,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-24",
+          "Note_Reelle": 16.16,
+          "Note_Predite": 16.15,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.9
+        },
+        {
+          "Etudiant_ID": "ETU-25",
+          "Note_Reelle": 9.2,
+          "Note_Predite": 10.82,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 83.3
+        },
+        {
+          "Etudiant_ID": "ETU-26",
+          "Note_Reelle": 10.58,
+          "Note_Predite": 12.2,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 96.5
+        },
+        {
+          "Etudiant_ID": "ETU-27",
+          "Note_Reelle": 11.53,
+          "Note_Predite": 14.56,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.7
+        },
+        {
+          "Etudiant_ID": "ETU-28",
+          "Note_Reelle": 11.15,
+          "Note_Predite": 11.78,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 92.1
+        },
+        {
+          "Etudiant_ID": "ETU-29",
+          "Note_Reelle": 15.71,
+          "Note_Predite": 15.47,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        },
+        {
+          "Etudiant_ID": "ETU-30",
+          "Note_Reelle": 12.9,
+          "Note_Predite": 11.79,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-31",
+          "Note_Reelle": 14.42,
+          "Note_Predite": 14.99,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-32",
+          "Note_Reelle": 14.02,
+          "Note_Predite": 12.49,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.4
+        },
+        {
+          "Etudiant_ID": "ETU-33",
+          "Note_Reelle": 12.9,
+          "Note_Predite": 14.65,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-34",
+          "Note_Reelle": 8.02,
+          "Note_Predite": 10.87,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 53.9
+        },
+        {
+          "Etudiant_ID": "ETU-35",
+          "Note_Reelle": 10.03,
+          "Note_Predite": 10.43,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 62.6
+        },
+        {
+          "Etudiant_ID": "ETU-36",
+          "Note_Reelle": 14.45,
+          "Note_Predite": 14.84,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-37",
+          "Note_Reelle": 10.75,
+          "Note_Predite": 10.22,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 70.2
+        },
+        {
+          "Etudiant_ID": "ETU-38",
+          "Note_Reelle": 10.18,
+          "Note_Predite": 12.92,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.4
+        },
+        {
+          "Etudiant_ID": "ETU-39",
+          "Note_Reelle": 11.81,
+          "Note_Predite": 11.45,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 95.9
+        },
+        {
+          "Etudiant_ID": "ETU-40",
+          "Note_Reelle": 9.01,
+          "Note_Predite": 10.93,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 93.3
+        },
+        {
+          "Etudiant_ID": "ETU-41",
+          "Note_Reelle": 11.25,
+          "Note_Predite": 11.19,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        },
+        {
+          "Etudiant_ID": "ETU-42",
+          "Note_Reelle": 13.79,
+          "Note_Predite": 12.28,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 91.0
+        },
+        {
+          "Etudiant_ID": "ETU-43",
+          "Note_Reelle": 10.95,
+          "Note_Predite": 11.73,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-44",
+          "Note_Reelle": 11.22,
+          "Note_Predite": 10.96,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 90.5
+        },
+        {
+          "Etudiant_ID": "ETU-45",
+          "Note_Reelle": 11.89,
+          "Note_Predite": 12.12,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        }
+      ]
+    },
+    "m124": {
+      "label": "M124 — Cloud computing et Sécurité des applications",
+      "mae": 1.05,
+      "r2": 0.63,
+      "accuracy": 88.9,
+      "predictions": [
+        {
+          "Etudiant_ID": "ETU-01",
+          "Note_Reelle": 15.32,
+          "Note_Predite": 15.75,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-02",
+          "Note_Reelle": 12.57,
+          "Note_Predite": 11.22,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.3
+        },
+        {
+          "Etudiant_ID": "ETU-03",
+          "Note_Reelle": 9.08,
+          "Note_Predite": 9.79,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 15.5
+        },
+        {
+          "Etudiant_ID": "ETU-04",
+          "Note_Reelle": 13.56,
+          "Note_Predite": 11.9,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.1
+        },
+        {
+          "Etudiant_ID": "ETU-05",
+          "Note_Reelle": 11.86,
+          "Note_Predite": 12.85,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-06",
+          "Note_Reelle": 11.91,
+          "Note_Predite": 12.81,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.5
+        },
+        {
+          "Etudiant_ID": "ETU-07",
+          "Note_Reelle": 14.06,
+          "Note_Predite": 13.45,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-08",
+          "Note_Reelle": 10.55,
+          "Note_Predite": 11.57,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-09",
+          "Note_Reelle": 10.57,
+          "Note_Predite": 11.1,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 73.7
+        },
+        {
+          "Etudiant_ID": "ETU-10",
+          "Note_Reelle": 12.02,
+          "Note_Predite": 13.42,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.5
+        },
+        {
+          "Etudiant_ID": "ETU-11",
+          "Note_Reelle": 15.69,
+          "Note_Predite": 13.45,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.3
+        },
+        {
+          "Etudiant_ID": "ETU-12",
+          "Note_Reelle": 10.89,
+          "Note_Predite": 10.96,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.7
+        },
+        {
+          "Etudiant_ID": "ETU-13",
+          "Note_Reelle": 11.56,
+          "Note_Predite": 12.99,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-14",
+          "Note_Reelle": 11.24,
+          "Note_Predite": 11.08,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 86.5
+        },
+        {
+          "Etudiant_ID": "ETU-15",
+          "Note_Reelle": 13.83,
+          "Note_Predite": 15.42,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.4
+        },
+        {
+          "Etudiant_ID": "ETU-16",
+          "Note_Reelle": 12.19,
+          "Note_Predite": 11.98,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-17",
+          "Note_Reelle": 12.58,
+          "Note_Predite": 12.16,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 96.5
+        },
+        {
+          "Etudiant_ID": "ETU-18",
+          "Note_Reelle": 13.94,
+          "Note_Predite": 13.41,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-19",
+          "Note_Reelle": 13.18,
+          "Note_Predite": 14.64,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-20",
+          "Note_Reelle": 9.71,
+          "Note_Predite": 10.29,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 27.5
+        },
+        {
+          "Etudiant_ID": "ETU-21",
+          "Note_Reelle": 12.03,
+          "Note_Predite": 11.44,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 95.9
+        },
+        {
+          "Etudiant_ID": "ETU-22",
+          "Note_Reelle": 11.11,
+          "Note_Predite": 13.46,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.9
+        },
+        {
+          "Etudiant_ID": "ETU-23",
+          "Note_Reelle": 11.66,
+          "Note_Predite": 12.97,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.8
+        },
+        {
+          "Etudiant_ID": "ETU-24",
+          "Note_Reelle": 16.67,
+          "Note_Predite": 16.68,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-25",
+          "Note_Reelle": 13.99,
+          "Note_Predite": 12.33,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.6
+        },
+        {
+          "Etudiant_ID": "ETU-26",
+          "Note_Reelle": 9.55,
+          "Note_Predite": 9.27,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 44.2
+        },
+        {
+          "Etudiant_ID": "ETU-27",
+          "Note_Reelle": 15.36,
+          "Note_Predite": 15.44,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.4
+        },
+        {
+          "Etudiant_ID": "ETU-28",
+          "Note_Reelle": 16.51,
+          "Note_Predite": 16.47,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-29",
+          "Note_Reelle": 17.58,
+          "Note_Predite": 14.68,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.5
+        },
+        {
+          "Etudiant_ID": "ETU-30",
+          "Note_Reelle": 16.02,
+          "Note_Predite": 14.91,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-31",
+          "Note_Reelle": 12.91,
+          "Note_Predite": 12.87,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 97.9
+        },
+        {
+          "Etudiant_ID": "ETU-32",
+          "Note_Reelle": 14.58,
+          "Note_Predite": 14.99,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-33",
+          "Note_Reelle": 12.15,
+          "Note_Predite": 13.93,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.8
+        },
+        {
+          "Etudiant_ID": "ETU-34",
+          "Note_Reelle": 13.99,
+          "Note_Predite": 14.54,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-35",
+          "Note_Reelle": 11.85,
+          "Note_Predite": 12.9,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-36",
+          "Note_Reelle": 10.37,
+          "Note_Predite": 12.66,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 98.6
+        },
+        {
+          "Etudiant_ID": "ETU-37",
+          "Note_Reelle": 10.59,
+          "Note_Predite": 11.58,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 94.4
+        },
+        {
+          "Etudiant_ID": "ETU-38",
+          "Note_Reelle": 8.0,
+          "Note_Predite": 8.98,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Non validé",
+          "Probabilite_Valide_Pct": 0.9
+        },
+        {
+          "Etudiant_ID": "ETU-39",
+          "Note_Reelle": 13.35,
+          "Note_Predite": 11.74,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 97.0
+        },
+        {
+          "Etudiant_ID": "ETU-40",
+          "Note_Reelle": 13.76,
+          "Note_Predite": 12.5,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-41",
+          "Note_Reelle": 14.38,
+          "Note_Predite": 13.67,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 100.0
+        },
+        {
+          "Etudiant_ID": "ETU-42",
+          "Note_Reelle": 14.18,
+          "Note_Predite": 12.83,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 94.9
+        },
+        {
+          "Etudiant_ID": "ETU-43",
+          "Note_Reelle": 12.88,
+          "Note_Predite": 12.41,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 97.8
+        },
+        {
+          "Etudiant_ID": "ETU-44",
+          "Note_Reelle": 9.34,
+          "Note_Predite": 10.58,
+          "Statut_Reel": "Non validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 88.2
+        },
+        {
+          "Etudiant_ID": "ETU-45",
+          "Note_Reelle": 15.58,
+          "Note_Predite": 14.32,
+          "Statut_Reel": "Validé",
+          "Statut_Predit": "Validé",
+          "Probabilite_Valide_Pct": 99.1
+        }
+      ]
+    }
+  }
+}
