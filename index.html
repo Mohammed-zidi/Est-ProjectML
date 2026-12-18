@@ -166,7 +166,9 @@
     }
 
     .table-wrap {
+      overflow-y: auto;
       overflow-x: auto;
+      max-height: 360px;
       border: 1px solid var(--border);
       border-radius: 8px;
     }
@@ -188,6 +190,9 @@
       background: var(--bg);
       font-weight: 600;
       color: var(--muted);
+      position: sticky;
+      top: 0;
+      z-index: 2;
     }
 
     tr:last-child td { border-bottom: none; }
